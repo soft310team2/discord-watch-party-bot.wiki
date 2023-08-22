@@ -12,12 +12,16 @@ Contributions:
 
 Jessica:
 * Approved and merged 6 pull requests
+* Set up Sonar Cloud for the repository
+* Wrote the contributing documentation
 
 Gauri:
 * Gave feedback on the /help and /wishlist_choose command
-* Wrote the code of conduct
+* Wrote the code of conduct documentation
 * Created the /watchlist_create command
 * Created the /watchlist_see_all command
+* Created the /watchlist_delete_all command
+* Created the issue templates
 
 
 Rebecca:
@@ -29,9 +33,12 @@ Rebecca:
 Michelle:
 * Created the /wishlist_delete_media command
 * Created the /watchlist_add command
+* Created the licensing documentation
 
 Matthew:
-* 
+* Created the initial discord bot
+* Created the /ping command
+* Created the /popcorn command
 
 Caleb:
 * Created the /watchlist_notifyall command
