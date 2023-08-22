@@ -11,7 +11,7 @@ Contributors:
 Contributions:
 
 Jessica:
-* Approved and merged 6 pull requests
+* Approved and merged 8 pull requests
 * Set up Sonar Cloud for the repository
 * Wrote the contributing documentation
 
