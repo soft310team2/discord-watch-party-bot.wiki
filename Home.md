@@ -33,7 +33,9 @@ Rebecca:
 Michelle:
 * Created the /wishlist_delete_media command
 * Created the /watchlist_add command
+* Created the /watchlist_clear command
 * Created the licensing documentation
+* Reviewed & approved a couple of pull requests
 
 Matthew:
 * Created the initial discord bot
