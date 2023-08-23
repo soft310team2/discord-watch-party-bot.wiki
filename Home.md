@@ -46,5 +46,5 @@ Caleb:
 * Created the /watchlist_leave command
 * Created the /watchlist_join command
 * Created the /watchlist_delete command
-
+* Approved and merged pull requests
 
