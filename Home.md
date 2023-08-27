@@ -1,16 +1,16 @@
-Welcome to the discord-watch-party-bot wiki!
+## Welcome to the discord-watch-party-bot wiki!
 
-Contributors:
+## Contributors:
 * jess-lowe - Jessica Lowe
-* GauriRaj - Gauri Raj
+* GauriRaj - Samhar Aeron
 * rhun558 - Rebecca Hunt
 * mwan391 - Michelle Wang
 * mattysteves - Matthew Stevens
 * calebWei - Caleb Wei
 
-Contributions:
+## Contributions:
 
-Jessica:
+### Jessica:
 * Approved and merged 8 pull requests
 * Set up Sonar Cloud for the repository
 * Set up initial issues in the repository
@@ -20,35 +20,36 @@ Jessica:
 * Set up slides
 * Presented
 
-Gauri:
+### Samhar:
 * Gave feedback on the /help and /choose command
 * Wrote the code of conduct documentation
 * Created the /create command
 * Created the /seeall command
 * Created the /deleteall command
 * Created the issue templates
+* Meeting minutes
 
 
-Rebecca:
+### Rebecca:
 * Created the wiki
 * Created the /choose command
 * Created the /help command
 * Approved and merged the Fixed type #40 pull request
 
-Michelle:
+### Michelle:
 * Created the /remove command
 * Created the /add command
 * Created the /clear command
 * Created the licensing documentation
 * Reviewed & approved a couple of pull requests
 
-Matthew:
+### Matthew:
 * Created the initial discord bot
 * Created the /ping command
 * Created the /popcorn command
 * Handled permissions for users 
 
-Caleb:
+### Caleb:
 * Created the /poke command
 * Created the /participants command
 * Created the /leave command
@@ -57,3 +58,35 @@ Caleb:
 * Approved and merged pull requests
 * Presented
 
+## Meeting minutes
+Here are the minutes from our group meetings, most communication was held over Discord as and when needed.
+
+### 25th July 2023
+* Shortlisted project ideas
+1) discord bot watch party
+2) when to meet but pretty
+3) path finding visualiser
+4) reverse space invaders
+5) team decider app
+6) house task app
+7) colour math game
+8) Christmas list
+9) secret Santa extension
+* decided on project idea
+* decided on tech stack
+* decided on communication means
+* decided on expectations
+* started project proposal
+
+### 15th August 2023
+* discussed project requirements
+* discussed work distribution
+* discussed project plan moving forward
+* discussed difficulties encountered so far
+* started focus work on project implementation
+
+### 25th August 2023
+* discussed presentation
+* discussed project wrap up
+* created presentation slide deck
+* discussed project issues 
