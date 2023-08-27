@@ -29,6 +29,7 @@
 * Created the /deleteall command
 * Created the issue templates
 * Meeting minutes
+* Set up release 1
 
 
 ### Rebecca:
