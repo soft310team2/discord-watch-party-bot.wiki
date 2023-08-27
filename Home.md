@@ -62,6 +62,7 @@
 
 ## Meeting minutes
 Here are the minutes from our group meetings, most communication was held over Discord as and when needed.
+All issues were discussed either in person, or over voice call, or over message to be approved before being worked on, most issues were approved in meetings.
 
 ### 25th July 2023
 * Shortlisted project ideas
@@ -79,6 +80,7 @@ Here are the minutes from our group meetings, most communication was held over D
 * decided on communication means
 * decided on expectations
 * started project proposal
+* created and approved issues
 
 ### 15th August 2023
 * discussed project requirements
@@ -86,9 +88,11 @@ Here are the minutes from our group meetings, most communication was held over D
 * discussed project plan moving forward
 * discussed difficulties encountered so far
 * started focus work on project implementation
+* created and approved issues
 
 ### 25th August 2023
 * discussed presentation
 * discussed project wrap up
 * created presentation slide deck
 * discussed project issues 
+* created and approved issues
