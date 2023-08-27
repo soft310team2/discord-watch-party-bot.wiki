@@ -1,17 +1,17 @@
 ## Welcome to the discord-watch-party-bot wiki!
 
 ## Contributors:
-* jess-lowe - Jessica Lowe
-* GauriRaj - Samhar Aeron
-* rhun558 - Rebecca Hunt
-* mwan391 - Michelle Wang
+* jess-lowe - Jessica Lowe 
+* GauriRaj - Samhar Aeron 
+* rhun558 - Rebecca Hunt 
+* mwan391 - Michelle Wang 
 * mattysteves - Matthew Stevens
-* calebWei - Caleb Wei
+* calebWei - Caleb Wei 
 
 ## Contributions:
 
 ### Jessica:
-* Approved and merged 8 pull requests
+* Approved and merged most pull requests
 * Set up Sonar Cloud for the repository
 * Set up initial issues in the repository
 * Wrote the contributing documentation
@@ -23,6 +23,7 @@
 ### Samhar:
 * Gave feedback on the /help and /choose command
 * Wrote the code of conduct documentation
+* Approved and merged some pull requests
 * Created the /create command
 * Created the /seeall command
 * Created the /deleteall command
@@ -34,14 +35,15 @@
 * Created the wiki
 * Created the /choose command
 * Created the /help command
-* Approved and merged the Fixed type #40 pull request
+* Approved and merged some pull requests
 
 ### Michelle:
 * Created the /remove command
 * Created the /add command
 * Created the /clear command
 * Created the licensing documentation
-* Reviewed & approved a couple of pull requests
+* Approved and merged some pull requests
+
 
 ### Matthew:
 * Created the initial discord bot
@@ -55,7 +57,7 @@
 * Created the /leave command
 * Created the /join command
 * Created the /delete command
-* Approved and merged pull requests
+* Approved and merged most pull requests
 * Presented
 
 ## Meeting minutes
