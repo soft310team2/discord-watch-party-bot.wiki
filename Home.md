@@ -1,6 +1,6 @@
 ## Welcome to the discord-watch-party-bot wiki!
 
-## Contributors:
+## Contributors (Release 1):
 * jess-lowe - Jessica Lowe 
 * GauriRaj - Samhar Aeron 
 * rhun558 - Rebecca Hunt 
